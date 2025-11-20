@@ -1,0 +1,5 @@
+{
+  "name": "PhotoCritique AI",
+  "description": "An intelligent photo editor that provides professional composition analysis and generates AI-enhanced edits using Gemini.",
+  "requestFramePermissions": []
+}
